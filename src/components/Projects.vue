@@ -8,6 +8,43 @@
     <div class="project-list">
       <article class="project-card">
         <div class="thumb">
+          <img
+            src="../assets/images/ebs.png"
+            alt="EBS AI교육플랫폼 메인 디자인"
+          />
+          <div class="thumb-hover">
+            <span>View Project</span>
+          </div>
+        </div>
+        <div class="project-head">
+          <span class="category">Education</span>
+          <span class="date">2026.09 - 2026.12 (예정)</span>
+        </div>
+
+        <h3>EBS AI교육플랫폼 전환 사업</h3>
+
+        <p class="desc">
+          AI 교육 플랫폼의 주요 서비스 UI 퍼블리싱을 담당하고, 태블릿 화면 대응 및 개발 연동에 따른 UI 품질 개선을 수행했습니다.
+        </p>
+
+        <dl class="project-info">
+          <div>
+            <dt>Role</dt>
+            <dd>UI Publisher</dd>
+          </div>
+          <div>
+            <dt>Work</dt>
+            <dd>고객센터, 커뮤니티, 마이페이지, 역량 진단, 태블릿 대응 및 QA</dd>
+          </div>
+          <div>
+            <dt>Tech</dt>
+            <dd>HTML5 · CSS3 · SVN</dd>
+          </div>
+        </dl>
+      </article>
+
+      <article class="project-card">
+        <div class="thumb">
 					<img
 						src="../assets/images/school365.png"
 						alt="한국교육시설안전원 대국민 포털 화면"

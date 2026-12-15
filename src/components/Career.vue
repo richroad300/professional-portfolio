@@ -7,6 +7,14 @@
 
     <div class="timeline">
       <div class="career-item">
+        <span class="period">2026.09 - 2026.12 (예정)</span>
+        <div>
+          <h3>EBS AI교육플랫폼 전환 사업</h3>
+          <p>주요 서비스 UI 퍼블리싱 · 태블릿 대응 · 개발 연동 및 QA</p>
+        </div>
+      </div>
+
+      <div class="career-item">
         <span class="period">2025.08 - 2025.12</span>
         <div>
           <h3>한국교육시설안전원 대국민 포털</h3>
