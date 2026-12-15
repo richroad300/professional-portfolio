@@ -32,10 +32,18 @@ import Footer from '../components/Footer.vue'
 
 <style scoped>
 .section-bg {
-  margin-left: calc(50% - 50vw);
-  margin-right: calc(50% - 50vw);
-  padding-left: calc(50vw - 50%);
-  padding-right: calc(50vw - 50%);
+  position: relative;
+  isolation: isolate;
+}
+.section-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
   background: #f9fafb;
+  /* Full-bleed paint without 100vw layout overflow. */
+  box-shadow: 0 0 0 100vmax #f9fafb;
+  clip-path: inset(0 -100vmax);
 }
 </style>
