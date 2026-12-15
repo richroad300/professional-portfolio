@@ -40,6 +40,14 @@
             <dt>Tech</dt>
             <dd>HTML5 · CSS3 · SVN</dd>
           </div>
+          <div>
+						<dt>URL</dt>
+						<dd>
+							<a href="https://www.ebsai.co.kr/" target="_blank" rel="noopener noreferrer" class="site-link">
+								Visit Site →
+							</a>
+						</dd>
+					</div>
         </dl>
       </article>
 
